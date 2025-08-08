@@ -1,0 +1,15 @@
+.star::before,
+.star::after {
+    background-color: #2C3D50;
+}
+input{
+    box-shadow: rgba(17, 17, 26, 0.1) 0px 1px 0px;
+    
+}
+.container{
+    width: 65%;
+}
+
+.d-cust{
+    display: none !important;
+}

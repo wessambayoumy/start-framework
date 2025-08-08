@@ -1,0 +1,22 @@
+.star::before,
+.star::after {
+    background-color: #2C3D50;
+}
+
+.layer{
+    background-color: rgba(26, 188, 156, 0.85);
+    transition: all 0.5s ;
+    -webkit-transition: all 0.5s ;
+    -moz-transition: all 0.5s ;
+    -ms-transition: all 0.5s ;
+    -o-transition: all 0.5s ;
+}
+
+figure:hover .layer {
+    display: unset !important;
+    
+}
+
+.layer i{
+    padding-block: calc(30*0.25rem);
+}

@@ -1,1 +1,30 @@
 /* You can add global styles to this file, and also import other style files */
+@import "tailwindcss";
+
+.bg-active {
+    background-color: #1ABC9C;
+
+}
+
+.star{
+    position: relative;
+}
+
+.star::before {
+    content: "";
+    width: 10%;
+    height: 5px;
+    position: absolute;
+    background-color: white;
+    left: 38%;
+    top: 58%;
+}
+.star::after {
+    content: "";
+    width: 10%;
+    height: 5px;
+    position: absolute;
+    background-color: white;
+    right:38%;
+    top: 58%;
+}

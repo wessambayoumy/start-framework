@@ -1,0 +1,23 @@
+<section class="py-3">
+    <div class="text-center text-[#2C3D50]">
+        <h3 class=" fs-1 fw-bolder">CONTACT COMPONENT</h3>
+        <div class="star"><i class=" fa-solid fa-star"></i></div>
+    </div>
+    <div class="container my-5">
+        <form action="">
+            <label for="username" [class.d-cust]="!username.length" class="text-[#1ABC9C]   label1">userName:</label>
+            <input id="name" name="username" type="text" class="d-block p-2 w-100 mb-3 outline-0 position-relative"
+                [(ngModel)]="username" placeholder="userName">
+            <label for="" [class.d-cust]="!email.length" class="text-[#1ABC9C] label2">userEmail:</label>
+            <input id="email" name="email" type="email" class="d-block p-2 w-100 mb-3 outline-0" [(ngModel)]="email"
+                placeholder="userEmail">
+            <label for="" [class.d-cust]="!age.length" class="text-[#1ABC9C] label3">userAge:</label>
+            <input id="age" name="age" type="text" class="d-block p-2 w-100 mb-3 outline-0" [(ngModel)]="age"
+                placeholder="userAge">
+            <label for="" [class.d-cust]="!password.length" class="text-[#1ABC9C] label4">userPassword:</label>
+            <input id="password" name="password" type="password" class="d-block p-2 w-100 mb-3 outline-0"
+                [(ngModel)]="password" placeholder="userPassword">
+            <button class="btn bg-active text-white">send Message</button>
+        </form>
+    </div>
+</section>
